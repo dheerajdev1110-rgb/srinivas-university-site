@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="en">
+<head>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Srinivas University — Learn Different</title>
+
+  <link rel="stylesheet" href="css/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- loader -->
+  <div id="loader" role="status" aria-hidden="false">
+    <div class="loader-inner">
+      <img src="assets/images/logo.png" alt="logo" class="loader-logo">
+      <div style="display:flex;gap:8px">
+        <div style="width:10px;height:10px;border-radius:8px;background:#007AFF;opacity:.2;animation:dot 1s infinite"></div>
+        <div style="width:10px;height:10px;border-radius:8px;background:#007AFF;opacity:.2;animation:dot 1s .12s infinite"></div>
+        <div style="width:10px;height:10px;border-radius:8px;background:#007AFF;opacity:.2;animation:dot 1s .24s infinite"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- header -->
+<header class="site-header">
+  <div class="nav-card wrap">
+    <div class="brand">
+      <!-- prefer <img> to load the SVG file (fast, cacheable) -->
+      <img src="assets/images/logo.svg" alt="Srinivas University" class="site-logo">
+      <div>
+        <h1 class="brand-title">Srinivas University</h1>
+        <div class="brand-sub">SAMAGRA GNANA</div>
+      </div>
+    </div>
+
+    <nav class="main" role="navigation" aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="programs.html">Programs</a>
+      <a class="btn-cta" href="https://srinivasuniversity.edu.in/" target="_blank" rel="noopener">Official Site</a>
+
+      <button id="themeToggle" class="theme-toggle" aria-label="Toggle theme">🌓</button>
+    </nav>
+  </div>
+</header>
+
+  <!-- hero -->
+  <section class="hero" id="home" aria-label="Intro">
+    <div class="content wrap">
+      <div>
+        <h1>Learn Different. Build Future-ready Skills.</h1>
+        <p>Industry-integrated programs: Cloud, AI, Full-Stack, Engineering, Healthcare and Management. Hands-on labs, research centres and placement support.</p>
+        <div class="actions hero-actions">
+          <a class="btn-cta" href="programs.html">Explore Programs</a>
+          <a href="#about" style="padding:8px 12px;border-radius:10px;background:transparent;color:#fff;border:1px solid rgba(255,255,255,0.12)">About</a>
+        </div>
+      </div>
+
+      <aside class="hero-right" aria-hidden="true">
+        <div class="stat" style="margin-bottom:8px"><strong>70+</strong><small style="color:rgba(255,255,255,.92)">Programs</small></div>
+        <div class="stat" style="margin-bottom:8px"><strong>2</strong><small style="color:rgba(255,255,255,.92)">Campuses</small></div>
+        <div class="stat"><strong>Placement</strong><small style="color:rgba(255,255,255,.92)">Industry partnerships</small></div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- about panel -->
+  <section id="about" class="panel reveal" aria-labelledby="aboutTitle">
+    <div class="wrap panel-grid">
+      <div>
+        <h2 id="aboutTitle" class="about-title">About Srinivas University</h2>
+        <p class="about-text">
+          Srinivas University, Mangaluru is a private multidisciplinary institution committed to delivering industry-aligned education.
+          The university offers undergraduate, postgraduate and research programs including BCA (Cloud & AI), B.Tech, MBA, MCA, Pharmacy, Nursing and allied health courses.
+          With modern digital classrooms, research labs, and strong placement support, we prepare students for real-world careers.
+        </p>
+
+        <div class="feature-grid" aria-hidden="false">
+          <div class="feature">
+            <h4>Industry-aligned Curriculum</h4>
+            <p>Programs co-designed with industry to ensure employability and hands-on skills.</p>
+          </div>
+          <div class="feature">
+            <h4>Modern Labs & Research</h4>
+            <p>High-performance computing labs, cloud clusters and project spaces.</p>
+          </div>
+          <div class="feature">
+            <h4>Placement & Internships</h4>
+            <p>Strong placement cell, internship pipelines and soft-skills training.</p>
+          </div>
+        </div>
+      </div>
+
+      <aside>
+        <div style="text-align:center">
+          <video controls playsinline muted style="width:100%;border-radius:12px;box-shadow:0 12px 30px rgba(7,18,37,0.08)">
+            <source src="assets/videos/campus.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+          </video>
+          <div style="font-size:13px;color:var(--muted);margin-top:10px">Campus tour — local video</div>
+
+          <div class="testimonials" style="margin-top:18px">
+            <div class="testimonial">
+              <strong>ARAVIND SAJEEVAN.</strong>
+              <p>“PLAYBOY IN CAMPUS.”</p>
+            </div>
+            <div class="testimonial">
+              <strong> SAJEEVAN.</strong>
+              <p>“I AM THAT PLAY BOYS FATHER (PROUD).”</p>
+            </div>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- programs -->
+  <section class="section reveal" id="programs">
+    <div class="wrap">
+      <h2 style="margin:0 0 12px">Featured Programs</h2>
+      <div class="program-grid">
+        <div class="program">
+          <h3>BCA — Cloud & AI</h3>
+          <p style="color:var(--muted)">3-year program with hands-on cloud labs, full-stack and ML projects.</p>
+        </div>
+        <div class="program">
+          <h3>B.Tech — Computer Science</h3>
+          <p style="color:var(--muted)">4-year program with labs and research options.</p>
+        </div>
+        <div class="program">
+          <h3>MBA — Management</h3>
+          <p style="color:var(--muted)">2-year professional program with industry internships.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- gallery -->
+  <section class="gallery reveal" id="gallery">
+    <div class="wrap">
+      <h2 style="margin:0 0 16px">Campus Gallery</h2>
+      <div class="slides">
+        <div class="slide" style="background-image:url('assets/images/slide1.jpg')"></div>
+        <div class="slide" style="background-image:url('assets/images/slide2.jpg')"></div>
+        <div class="slide" style="background-image:url('assets/images/slide3.jpg')"></div>
+        <div class="slide" style="background-image:url('assets/images/slide4.jpg')"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- stats -->
+  <section class="stats reveal">
+    <div class="wrap">
+      <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap">
+        <div class="stat"><h3 style="margin:0">15,000+</h3><p style="margin:6px 0 0;color:var(--muted)">Students</p></div>
+        <div class="stat"><h3 style="margin:0">95%</h3><p style="margin:6px 0 0;color:var(--muted)">Placement Rate</p></div>
+        <div class="stat"><h3 style="margin:0">100+</h3><p style="margin:6px 0 0;color:var(--muted)">Programs & Courses</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta reveal">
+    <div class="wrap">
+      <h2>Be a part of the future</h2>
+      <p style="color:var(--muted)">Admissions open. Apply now to join programs designed for industry outcomes.</p>
+      <div style="margin-top:12px"><a class="btn-cta" href="about.html">Apply Now</a></div>
+    </div>
+  </section>
+
+  <!-- footer -->
+  <footer class="site-footer">
+    <div class="wrap">
+      <strong>Srinivas University</strong><br>
+      Srinivas City Campus & Mukka Campus, Mangaluru, Karnataka • <a href="mailto:info@srinivasuniversity.edu.in">info@srinivasuniversity.edu.in</a>
+      <p style="margin-top:8px;color:var(--muted)">© 2025 Srinivas University. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

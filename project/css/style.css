@@ -1,0 +1,249 @@
+.about-video {
+  width: 100%;
+  max-width: 1000px; /* bigger video */
+  margin: 20px auto;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.about-video video {
+  width: 100%;
+  height: 500px; /* increase height */
+  object-fit: cover;
+  border-radius: 20px;
+  display: block;
+}
+/* Fix stats section text color */
+.stats-grid *, .stat *, .stats-grid small, .stats-grid strong {
+  color: var(--text) !important;
+}
+/* Force card text to follow theme colors */
+.cards *, 
+.feature-card *, 
+.program-card *, 
+.grid-3 *, 
+.col *, 
+.column * {
+  color: var(--text) !important;
+}
+/* Fix feature section text color for dark/light theme */
+.features-section,
+.features-section h2,
+.features-section p,
+.feature-box,
+.feature-box h3,
+.feature-box p {
+    color: var(--text) !important;
+}
+:root {
+  --bg-light: #ffffff;
+  --bg-dark: #0b0c10;
+
+  --text-dark: #000000;
+  --text-light: #ffffff;
+
+  --neon-blue: #00eaff;
+  --neon-purple: #8a2be2;
+  --neon-pink: #ff007f;
+  --glass: rgba(255,255,255,0.07);
+}
+
+/* Default theme */
+body {
+  background: var(--bg-dark);
+  color: var(--text-light);
+}
+.neon-title {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 3rem;
+  color: var(--neon-blue);
+  text-shadow: 0 0 10px var(--neon-blue), 0 0 20px var(--neon-blue);
+}
+
+.neon-btn {
+  padding: 10px 20px;
+  border: 2px solid var(--neon-blue);
+  border-radius: 8px;
+  cursor: pointer;
+  background: transparent;
+  color: var(--neon-blue);
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.neon-btn:hover {
+  background: var(--neon-blue);
+  color: #000;
+  box-shadow: 0 0 10px var(--neon-blue);
+}
+a {
+    text-decoration: none;
+    color: var(--text);
+}
+
+a:hover {
+    opacity: 0.7;
+}
+
+button {
+    background: var(--primary);
+    color: var(--text);
+    border: none;
+    padding: 8px 16px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    opacity: 0.85;
+}
+/* Force text to follow theme colors */
+body, p, h1, h2, h3, h4, h5, h6, a, button, span, li, label {
+    color: var(--text) !important;
+}
+/* style.css
+   Apple-inspired, Vision-like college site
+   Provides light/dark themes, glass UI, responsive layout
+*/
+
+:root{
+/* Light & Dark Theme Variable Defaults */
+:root {
+    --bg: #ffffff;
+    --text: #111111;
+}
+.dark-theme {
+    --bg: #000000;
+    --text: #ffffff;
+}
+.light-theme {
+    --bg: #ffffff;
+    --text: #111111;
+}
+  --bg:#F5F6F8;
+  --surface:#FFFFFF;
+  --muted:#6B7280;
+  --text:#071022;
+  --accent:#007AFF;
+  --glass: rgba(255,255,255,0.65);
+  --radius:18px;
+  --shadow-lg: 0 20px 50px rgba(8,18,40,0.08);
+  --maxw:1200px;
+  --transition: 280ms cubic-bezier(.2,.9,.2,1);
+}
+
+/* Dark theme variables */
+:root[data-theme="dark"]{
+  --bg:#071022;
+  --surface: rgba(7,16,34,0.6);
+  --muted:#94A3B8;
+  --text:#E6F0FF;
+  --accent:#0A84FF;
+  --glass: rgba(0,0,0,0.55);
+  --shadow-lg: 0 20px 50px rgba(0,0,0,0.35);
+}
+
+/* Reset */
+*{box-sizing:border-box}
+html,body{height:100%;margin:0;font-family:Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Poppins", sans-serif;-webkit-font-smoothing:antialiased;background:var(--bg);color:var(--text)}
+a{color:var(--accent);text-decoration:none}
+img,video{max-width:100%;display:block;border-radius:12px}
+
+/* Utility container */
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 20px}
+
+/* Loader (simple) */
+#loader{
+  position:fixed;inset:0;display:flex;align-items:center;justify-content:center;background:var(--bg);z-index:9999;
+}
+.loader-inner{display:flex;flex-direction:column;align-items:center;gap:12px}
+.loader-logo{width:64px;height:64px;border-radius:12px;object-fit:cover;box-shadow:0 12px 30px rgba(0,0,0,0.08)}
+
+/* Header / floating nav */
+header.site-header{
+  position:sticky;top:18px;z-index:80;display:flex;justify-content:center;padding:0 20px;margin-bottom:18px;
+}
+.nav-card{
+  width:calc(100% - 40px);max-width:var(--maxw);display:flex;align-items:center;justify-content:space-between;padding:12px 18px;border-radius:16px;background:var(--glass);backdrop-filter:blur(14px);box-shadow:var(--shadow-lg);border:1px solid rgba(255,255,255,0.6);transition:all var(--transition);
+}
+.brand{display:flex;gap:12px;align-items:center}
+.brand img{width:48px;height:48px;border-radius:12px;object-fit:cover}
+.brand h1{font-size:16px;margin:0;font-weight:700}
+nav.main{display:flex;gap:12px;align-items:center}
+nav.main a{padding:8px 10px;border-radius:10px;color:var(--text);font-weight:600;opacity:.95}
+nav.main a:hover{background:rgba(0,0,0,0.03)}
+.btn-cta{background:var(--accent);color:#041124;padding:8px 12px;border-radius:10px;font-weight:800}
+
+/* Theme toggle */
+.theme-toggle{margin-left:8px;padding:8px;border-radius:10px;background:transparent;border:none;cursor:pointer;font-size:18px}
+
+/* HERO */
+.hero{
+  height:70vh;min-height:420px;display:flex;align-items:center;padding:40px 0;position:relative;overflow:hidden;
+}
+.hero::before{
+  content:"";position:absolute;inset:0;background-image:url('../assets/images/campus-front.jpg');background-size:cover;background-position:center;filter:brightness(.5);transform:scale(1.03);will-change:transform;
+}
+.hero .content{position:relative;z-index:2;max-width:1100px;margin:0 auto;padding:0 20px;display:grid;grid-template-columns:1fr 380px;gap:28px;align-items:center}
+.hero h1{font-size:44px;line-height:1;color:#fff;margin:0;font-weight:800}
+.hero p{color:rgba(255,255,255,0.95);margin-top:12px;font-size:17px;max-width:640px}
+.hero .actions{margin-top:18px;display:flex;gap:12px;flex-wrap:wrap}
+.hero-right{background:rgba(255,255,255,0.06);padding:18px;border-radius:12px;color:#fff;backdrop-filter:blur(6px)}
+
+/* Glass about panel */
+.panel{
+  max-width:var(--maxw);margin:28px auto;padding:30px;border-radius:20px;background:var(--glass);backdrop-filter:blur(12px);box-shadow:var(--shadow-lg);border:1px solid rgba(255,255,255,0.5)
+}
+.panel-grid{display:grid;grid-template-columns:1fr 380px;gap:24px;align-items:start}
+.about-title{font-size:28px;margin:0 0 12px;color:var(--text);font-weight:800}
+.about-text{color:var(--muted);line-height:1.7;font-size:16px}
+
+/* Cards / features */
+.feature-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:16px}
+.feature{background:var(--surface);padding:16px;border-radius:12px;box-shadow:0 12px 30px rgba(8,18,40,0.06);border:1px solid rgba(10,20,40,0.03)}
+.feature h4{margin:0 0 8px}
+
+/* Programs */
+.section{padding:48px 20px}
+.section h2{font-size:28px;margin:0 0 12px}
+.program-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.program{padding:16px;border-radius:12px;background:linear-gradient(180deg,var(--surface),#fbfdff);box-shadow:0 10px 26px rgba(8,18,40,0.04)}
+
+/* Gallery slider */
+.gallery{padding:26px 20px}
+.slides{display:flex;gap:12px;overflow:hidden;border-radius:14px}
+.slide{min-width:300px;height:180px;background-position:center;background-size:cover;border-radius:12px;box-shadow:0 12px 26px rgba(7,18,37,0.06);flex:0 0 auto}
+
+/* Testimonials */
+.testimonials{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:18px}
+.testimonial{background:var(--surface);padding:14px;border-radius:12px;box-shadow:0 10px 24px rgba(8,18,40,0.06)}
+
+/* CTA */
+.cta{padding:40px 20px;text-align:center;background:linear-gradient(180deg,rgba(255,255,255,0.03),transparent)}
+.cta h2{font-size:28px;margin-bottom:6px}
+
+/* Stats */
+.stats{display:flex;gap:18px;justify-content:center;padding:18px 20px}
+.stat{background:var(--surface);padding:18px;border-radius:12px;box-shadow:0 10px 26px rgba(8,18,40,0.04);min-width:140px;text-align:center}
+
+/* Footer */
+footer.site-footer{padding:36px 20px;text-align:center;color:var(--muted)}
+
+/* Reveal animation utility */
+.reveal{opacity:0;transform:translateY(12px);transition:all 600ms cubic-bezier(.2,.9,.2,1)}
+.reveal.visible{opacity:1;transform:none}
+
+/* Responsive */
+@media(max-width:1000px){
+  .hero .content{grid-template-columns:1fr}
+  .panel-grid{grid-template-columns:1fr}
+  .feature-grid{grid-template-columns:repeat(2,1fr)}
+  .program-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:640px){
+  nav.main{display:none}
+  .feature-grid{grid-template-columns:1fr}
+  .slides .slide{min-width:220px}
+  .hero{height:56vh}
+  .hero h1{font-size:28px}
+}

@@ -1,0 +1,19 @@
+<svg width="120" height="120" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="gradBlue" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0A84FF"/>
+      <stop offset="100%" stop-color="#0047B3"/>
+    </linearGradient>
+  </defs>
+
+  <circle cx="60" cy="60" r="56" fill="#0B0B0B" stroke="#1A73E8" stroke-width="2"/>
+
+  <text x="50%" y="56%" text-anchor="middle"
+        font-family="SF Pro Display, Helvetica, Arial"
+        font-size="56"
+        fill="url(#gradBlue)"
+        font-weight="700"
+        dy=".35em">
+    S
+  </text>
+</svg>
